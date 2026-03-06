@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docuser
+
+# User Secrets
+appsettings.Development.json
+appsettings.json
+appsettings.Production.json
+
+# VS
+.vs/
